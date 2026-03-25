@@ -1,0 +1,222 @@
+body {
+  background-color: black;
+  color: white;
+}
+svg {
+  color: white;
+  fill: white;
+}
+input {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  padding: 8px;
+  border-radius: 5px;
+}
+button {
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.Home{
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.nav{
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  color: white;
+  padding: 30px  10px;
+  font-size: 30px;
+  cursor: pointer;
+}
+.hero{
+width: 100%;
+height: 70%;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+flex-wrap: wrap;
+color: azure;
+padding: 10px 20px;
+}
+
+#tag{
+  font-size: 2vmax;
+}
+.cate{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.upimage,.genimage,.chat{
+  padding: 10px 20px ;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 19px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.upimage svg{
+  width: 25px;
+  height: 25px;
+  color: rgb(7, 240, 11);
+}
+.genimage svg{
+  width: 25px;
+  height: 25px;
+  color: rgb(59, 41, 130);
+}
+.chat svg{
+  width: 25px;
+  height: 25px;
+  color: rgb(85, 132, 44);
+}
+.upimage:hover,.genimage:hover,.chat:hover{
+background-color: rgba(240, 248, 255,0.108);
+}
+.input-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 20px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: black; /* Optional, if needed */
+  z-index: 1000; /* Ensure it stays on top */
+}
+
+.input-box input {
+  background-color: white;
+  color: black;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+#add,#submit{
+  width: 60px;
+  height: 60px;
+  border: 2px solid white;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  
+}
+#add svg, #submit svg{
+  width: 25px;
+  height: 30px;
+}
+form input{
+  max-width: 60%;
+  width: 60%;
+  height: 40px;
+  background-color: black;
+  border: 2px solid rgba(255,255, 255, 0.297);
+
+}
+.chat-page{
+  width: 100%;
+  height: 70%;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  overflow-y: auto;
+ 
+}
+.user,.ai{
+  width: 90%;
+  padding: 20px 30px;
+  color: white;
+  background-color: rgb(11, 16, 17);
+  border:2px solid rgba(255, 255, 255, 0.297);
+  
+  border-radius: 20px;
+  font-size: 20px;
+  
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+}
+.user img{
+  width: 200px;
+  border-radius: 20px;
+}
+.popup{
+  width: 200px;
+  height: 120px;
+  background-color: antiquewhite;
+  position: absolute;
+bottom: 120px;
+left: 15%;
+background-color: rgb(11, 16, 17);
+  border:2px solid rgba(255, 255, 255, 0.297);
+  border-radius: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap: 10px;
+
+}
+.select-up,.select-gen{
+  color: white;
+  width: 100%;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  font-size:18px ;
+  background-color: rgb(11, 16, 17);
+  border-radius: 30px;
+  cursor: pointer;
+
+}
+
+.select-up svg{
+  color: rgb(7, 240, 11);
+}
+.select-gen svg{
+  color: rgb(7, 236, 240);
+}
+.user:hover{
+  border: 2px solid red ;
+}
+.ai:hover{
+  border:2px solid green;
+}
+.select-up:hover,.select-gen:hover{
+background-color: rgb(38, 32, 32);
+}
+#genImg{
+  color: rgb(7, 236, 240);
+  }
+@media (max-width:500px) {
+  #tag{
+    font-size: 30px;
+  }
+}
